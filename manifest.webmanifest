@@ -1,0 +1,9 @@
+{
+  "name": "Malaysia Highway Simulator",
+  "short_name": "MY Highway",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071512",
+  "theme_color": "#071512",
+  "icons": []
+}

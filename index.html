@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#071512">
+  <meta name="description" content="Malaysia Highway Simulator - 3D driving prototype">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/src/style.css">
+  <title>Malaysia Highway Simulator</title>
+</head>
+<body>
+  <div id="game"></div>
+  <header class="topbar">
+    <div><strong>MALAYSIA HIGHWAY</strong><small>SIMULATOR · EARLY ACCESS</small></div>
+    <div class="status"><span class="dot"></span> FREE DRIVE</div>
+  </header>
+  <section class="hud">
+    <div class="speed"><strong id="speed">000</strong><span>KM/H</span></div>
+    <div class="gear"><span>GEAR</span><strong id="gear">D</strong></div>
+  </section>
+  <div class="hint" id="hint">W / ↑ throttle · S / ↓ brake · A D / ← → steer · C camera</div>
+  <div class="mobile-controls" aria-label="Mobile driving controls">
+    <div class="steering">
+      <button data-control="left" aria-label="Steer left">◀</button>
+      <button data-control="right" aria-label="Steer right">▶</button>
+    </div>
+    <div class="pedals">
+      <button data-control="brake" class="brake">BRAKE</button>
+      <button data-control="throttle" class="throttle">GAS</button>
+    </div>
+  </div>
+  <footer><span>WORLD: DEMO ROAD</span><span>AXIA PROTOTYPE</span><span id="fps">WEBGL</span></footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
