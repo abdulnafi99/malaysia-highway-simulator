@@ -1,8 +1,8 @@
 import * as THREE from "three";
-import { createWorld } from "./world/createWorld.js";
-import { createAxiaProxy } from "./vehicles/axiaProxy.js";
-import { InputController } from "./systems/input.js";
-import { FollowCamera } from "./systems/followCamera.js";
+import { createWorld } from "./createWorld.js";
+import { createAxiaProxy } from "./axiaProxy.js";
+import { InputController } from "./input.js";
+import { FollowCamera } from "./followCamera.js";
 
 const mount = document.querySelector("#game");
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
